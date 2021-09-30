@@ -1,0 +1,1 @@
+Preparation of four searches from the following, according to the value of the first four different values ​​of the last commit made of the previous release, a history (Issues) will be created for each search, with the corresponding test.
